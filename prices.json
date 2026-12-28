@@ -1,0 +1,18 @@
+{
+  "tender_matching_per_month": 95,
+  "bid_readiness_review": 350,
+  "bid_writing_from": 1500,
+  "bid_full_support_from": 2500,
+  "cyber_essentials_0_to_9_staff": 995,
+  "cyber_essentials_10_to_49_staff": 1750,
+  "cyber_essentials_50_to_249_staff": 2950,
+  "essentials_care_per_month": 295,
+  "cyber_essentials_plus_from": 2500,
+  "cyber_essentials_plus_to": 4500,
+  "security_lead_per_month_from": 1500,
+  "security_lead_per_month_to": 2500,
+  "it_process_review": 1500,
+  "it_pilot": 2500,
+  "training_half_day": 900,
+  "training_full_day": 1500
+}
