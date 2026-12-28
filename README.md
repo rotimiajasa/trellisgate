@@ -14,4 +14,26 @@ This repository is public. Keep prospects, margins, scripts and client informati
 
 ## Credits
 
-Headings use Butler by Fabian De Smet (Creative Commons Attribution-ShareAlike 4.0). Its numbers come from Bodoni Moda (OFL-BodoniModa.txt). Text uses Red Hat Text (OFL-RedHat.txt). The 3D icons and hero scene were made for Trellisgate.
+Headings use Butler by Fabian De Smet (Creative Commons Attribution-ShareAlike 4.0). Its numbers come from Bodoni Moda (OFL-BodoniModa.txt). Text uses Red Hat Text (OFL-RedHat.txt). The large words in the portrait use Red Hat Display (OFL-RedHat.txt).
+
+Photographs come from Unsplash under the Unsplash licence, which allows free commercial use. They are stock pictures, so don't describe the people in them as Trellisgate staff or clients. Sources, as unsplash.com/photos/ followed by the code:
+
+| File | Code |
+|---|---|
+| westminster, trails | dXA0_iWubTM |
+| cables | PSpf_XgOM5w |
+| clipboard | S-YM-CY8X8A |
+| papers | ZH4FUYiaczY |
+| signing | doplSDELX7E |
+| rack (tinted blue) | OnI_TNcIv9U |
+| bench | sMKUYIasyDM |
+| meeting | VBLHICVh-lI |
+| evening | QN1Sz74hVjg |
+| workshop | 9majps0fBCM |
+| worker | WzVW1jgvPpQ |
+
+The London skyline came from the earlier Trellisgate page.
+
+## Change a picture
+
+Replace the file in `photos/` with one of the same name and shape, change `?v=4` to the next number in `build.js`, run `node build.js` and push.
