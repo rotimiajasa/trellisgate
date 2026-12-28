@@ -12,4 +12,6 @@ Once trellisgate.co.uk points to GitHub Pages, add a file called `CNAME` contain
 
 This repository is public. Keep prospects, margins, scripts and client information out of it.
 
-Service photographs are used under the [Unsplash licence](https://unsplash.com/license): tender-search.jpg by Mediamodifier, bid-review.jpg by Olena Kholina, it-consulting.jpg and workshop.jpg by Vitaly Gariev. The 3D icons are Microsoft Fluent Emoji (MIT licence). The font licence is in OFL-RedHat.txt.
+## Credits
+
+Headings use Butler by Fabian De Smet (Creative Commons Attribution-ShareAlike 4.0). Its numbers come from Bodoni Moda (OFL-BodoniModa.txt). Text uses Red Hat Text (OFL-RedHat.txt). The 3D icons and hero scene were made for Trellisgate.
